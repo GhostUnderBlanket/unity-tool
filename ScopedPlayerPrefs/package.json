@@ -1,0 +1,17 @@
+{
+  "name": "com.blanket-ghost.scoped-playerprefs",
+  "version": "1.0.0",
+  "displayName": "Scoped PlayerPrefs",
+  "description": "A PlayerPrefs wrapper that stores keys under a scope, so editor clones used for multiplayer testing (ParrelSync, Multiplayer Play Mode) do not overwrite each other's saved data.",
+  "unity": "2021.3",
+  "license": "MIT",
+  "keywords": ["playerprefs", "save", "multiplayer", "parrelsync"],
+  "author": {
+    "name": "BlanketGhost",
+    "url": "https://github.com/GhostUnderBlanket"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GhostUnderBlanket/unity-tool.git"
+  }
+}
